@@ -1,0 +1,1 @@
+This application titled "Biman-Authentication" implements the Login, Registration, Edit Profile, Email Verification, Reset Password, Forgot Password, Delete Account, Two Factor Authentication features for users.
